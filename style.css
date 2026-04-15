@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+}
+
+header{
+
+    justify-content: space-between;
+    background: lightpink;
+    font-size: 1.5rem
+
+}
+
+main{
+    flex-direction: column;
+}
+h1{
+    color: #270b36;
+    font-style: italic;
+
+}
+.flexbox{
+    display: flex;
+    padding: 1rem;
+    gap: 2rem;
+
+}
